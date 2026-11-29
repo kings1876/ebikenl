@@ -24,7 +24,7 @@ Het woord bakfiets dekt twee soorten fietsen. Dat verschil bepaalt hoe je fiets 
 
 **De longtail** heeft een verlengd achterstuk met een brede bagagedrager. Hij is compacter, staat dichter bij een gewone fiets en past makkelijker in een schuur of berging. Kinderen zitten achter je op zitjes of op een speciale bank, en je kunt er flinke tassen aan hangen.
 
-Een voorbeeld van een longtail in onze catalogus is de [Cube Longtail Hybrid Deluxe 800](/product/cube-longtail-hybrid-deluxe-800). Ook de Tenways Longtail en de [Trek Fetch+ 2](/product/trek-fetch-2) zijn longtails. Kijk op de productpagina naar de beschrijving en de foto's om te zien welk type een model is.
+Een voorbeeld van een longtail in onze catalogus is de [Cube Longtail Hybrid Deluxe 800](/product/cube-longtail-hybrid-deluxe-800). Ook de Tenways Longtail en de [Trek Fetch+ 2](/product/trek-fetch-2) zijn longtails. Kijk op de productpagina naar de beschrijving en de foto's om te zien welk type een model is. Alles over dit type lees je in onze gids over een [longtail elektrische fiets kopen](/blog/longtail-elektrische-fiets-kopen).
 
 ![Tenways CARGO ONE elektrische bakfiets met riemaandrijving en traploze naaf](/images/catalog/tenways-cargo-one-1.webp "De Tenways CARGO ONE combineert een accu van 960 Wh met een riem en een traploze naaf.")
 

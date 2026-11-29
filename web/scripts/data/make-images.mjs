@@ -13,7 +13,8 @@ const CATALOG = path.join(PUBLIC, 'catalog');
 const force = process.argv.includes('--force');
 
 let made = 0;
-for (const f of fs.readdirSync(CATALOG).filter((n) => /\.webp$/.test(n) && !/-sm\.webp$/.test(n))) {
+// Skip existing variants: thumbnails (-sm) and the 800px main images (-md), which would otherwise get a -md-sm copy nobody uses.
+for (const f of fs.readdirSync(CATALOG).filter((n) => /\.webp$/.test(n) && !/-(sm|md)\.webp$/.test(n))) {
   const out = path.join(CATALOG, f.replace(/\.webp$/, '-sm.webp'));
   if (!force && fs.existsSync(out)) continue;
   await sharp(path.join(CATALOG, f)).resize(480, 360, { fit: 'inside' }).webp({ quality: 72 }).toFile(out);

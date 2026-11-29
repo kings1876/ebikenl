@@ -77,7 +77,7 @@ Het nadeel van deze fietsen is de kleine accu en de beperkte hulp op steile hell
 
 ## Gezin en vracht
 
-Voor kinderen en boodschappen is een bakfiets of longtail het beste. De [Cube Longtail Hybrid Deluxe 800](/product/cube-longtail-hybrid-deluxe-800) heeft een Bosch Cargo Line-motor van 120 Nm, een accu van 800 Wh en een traploze Enviolo-naaf. De Tenways Cargo One biedt met 960 Wh de grootste accu van alle bakfietsen in onze catalogus. Meer weten? Lees onze gids over een [elektrische bakfiets kopen](/blog/elektrische-bakfiets-kopen).
+Voor kinderen en boodschappen is een bakfiets of longtail het beste. De [Cube Longtail Hybrid Deluxe 800](/product/cube-longtail-hybrid-deluxe-800) heeft een Bosch Cargo Line-motor van 120 Nm, een accu van 800 Wh en een traploze Enviolo-naaf. De Tenways Cargo One biedt met 960 Wh de grootste accu van alle bakfietsen in onze catalogus. Meer weten? Lees onze gids over een [elektrische bakfiets kopen](/blog/elektrische-bakfiets-kopen) of over een [longtail elektrische fiets kopen](/blog/longtail-elektrische-fiets-kopen).
 
 ## Weinig ruimte en snel naar het werk
 
