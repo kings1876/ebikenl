@@ -55,7 +55,7 @@ In de winter is zout op de weg een vijand van metalen onderdelen. Spoel de fiets
 
 De aandrijving is het onderdeel dat het meest slijt. Bij een middenmotor loopt het koppel van de motor via de ketting en de tandwielen. Een versleten ketting rekt uit en beschadigt de tandwielen. Laat je ketting daarom regelmatig meten met een kettingmeter en vervang hem op tijd. Dat is goedkoper dan het vervangen van ketting, cassette en kettingblad samen.
 
-Een naafschakeling, zoals de Shimano Nexus in de [Cube Aruba Hybrid 600](/product/cube-aruba-hybrid-600) of de UT Gear-naaf in de [Kalkhoff Image 1 Advance](/product/kalkhoff-image-1-advance), vraagt weinig onderhoud. De onderdelen zitten beschermd in de naaf. Een traploze naaf zoals Enviolo is ook onderhoudsarm, maar de schakelkabel moet worden gecontroleerd.
+Een naafschakeling, zoals de Shimano Nexus in de [Cube Aruba Hybrid 600](/product/cube-aruba-hybrid-600) of de UT Gear-naaf in de [Kalkhoff Image 1 Advance](/product/kalkhoff-image-1-advance), vraagt weinig onderhoud. De onderdelen zitten beschermd in de naaf. Een traploze naaf zoals Enviolo is ook onderhoudsarm, maar de schakelkabel moet worden gecontroleerd. Bij een automatische naaf schakelt de naaf zelf. Meer daarover lees je in onze gids over een [elektrische fiets met automatische versnelling](/blog/elektrische-fiets-met-automatische-versnelling-kopen).
 
 Een riemaandrijving, zoals bij de [Tenways Cargo One](/product/tenways-cargo-one) en de [Cube Editor Hybrid Pro 360 FE](/product/cube-editor-hybrid-pro-360-fe), hoeft niet gesmeerd te worden. Je controleert de spanning en de staat van de riem. Een algemene uitleg staat op [Wikipedia](https://nl.wikipedia.org/wiki/Riemaandrijving).
 

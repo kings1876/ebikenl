@@ -44,7 +44,7 @@ Voor wie dagelijks in de stad fietst, in regen en in wind, wegen de voordelen va
 Omdat een riem altijd met een naaf werkt, is de keuze voor de naaf belangrijk als je een elektrische fiets met riemaandrijving wilt kopen. In onze catalogus komen drie soorten naven voor bij de riemmodellen.
 
 - **Shimano Nexus.** Veertien modellen hebben een Nexus-naaf met zeven of acht versnellingen. Dat is een bekende, robuuste naaf met vaste stappen.
-- **Enviolo.** Elf modellen hebben een Enviolo-naaf. Die schakelt traploos, dus zonder vaste stappen. Bij een Enviolo Automatiq schakelt de naaf zelf terwijl je fietst.
+- **Enviolo.** Elf modellen hebben een Enviolo-naaf. Die schakelt traploos, dus zonder vaste stappen. Bij een Enviolo Automatiq schakelt de naaf zelf terwijl je fietst. Welke modellen zo schakelen, lees je in onze gids over een [elektrische fiets met automatische versnelling kopen](/blog/elektrische-fiets-met-automatische-versnelling-kopen).
 - **Shimano E5.** Drie modellen hebben deze naaf met vijf versnellingen.
 
 Bij dertien modellen staat het type naaf niet in onze gegevens, en drie modellen hebben een andere schakeling. Kijk bij die fietsen op de productpagina of vraag het ons.
