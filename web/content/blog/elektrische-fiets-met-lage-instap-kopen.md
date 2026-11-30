@@ -72,7 +72,7 @@ E-bikes zijn zwaarder dan gewone fietsen. De lage-instapmodellen met bekend gewi
 
 ## Elektrische fiets met lage instap voor ouderen
 
-Veel zoekers vragen specifiek naar een elektrische fiets met lage instap voor ouderen. Voor die groep zijn andere punten extra belangrijk dan voor een sportieve fietser.
+Veel zoekers vragen specifiek naar een elektrische fiets met lage instap voor ouderen. Voor die groep zijn andere punten extra belangrijk dan voor een sportieve fietser. Alle tips en modellen staan in onze gids over een [elektrische fiets voor ouderen kopen](/blog/elektrische-fiets-voor-ouderen-kopen).
 
 Let ten eerste op stabiliteit. Een laag zwaartepunt en een middenmotor helpen daarbij, omdat het gewicht laag en centraal zit. Kies ten tweede een fiets waarvan je zadel en stuur ver verstelbaar zijn, zodat je rechtop en ontspannen zit. Let ten derde op eenvoudige bediening: een duidelijk display, een naafschakeling en remmen die licht aanvoelen.
 
