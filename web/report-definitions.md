@@ -40,3 +40,6 @@ Runs:
   2026-11-29: longtail-elektrische-fiets-kopen, elektrische-fiets-met-automatische-versnelling-kopen (batch 2026-11-29).
   Search Console read via Chrome (Performance, pages containing /blog/, last 7 days). Same page URL, updated in place.
   Workbook: web/reports/blog-report-2026-11-29.xlsx.
+  2026-11-30: elektrische-fiets-voor-ouderen-kopen, stoere-elektrische-fiets-kopen (batch 2026-11-30).
+  Search Console 22-28 Nov compared with the previous run (21-27 Nov). Same page URL, updated in place.
+  Workbook: web/reports/blog-report-2026-11-30.xlsx.
