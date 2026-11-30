@@ -28,7 +28,7 @@ Let op hoe het gewicht wordt opgegeven. Fabrikanten meten soms zonder pedalen, o
 
 Een lichte e-bike heeft vier duidelijke voordelen in het dagelijks gebruik.
 
-- **Tillen en parkeren.** Een fiets van 18 kilo til je makkelijker in een fietsenrek, een berging of een busje dan een fiets van 28 kilo.
+- **Tillen en parkeren.** Een fiets van 18 kilo til je makkelijker in een fietsenrek, een berging of een busje dan een fiets van 28 kilo. Dat is ook een belangrijk punt bij een [elektrische fiets voor ouderen](/blog/elektrische-fiets-voor-ouderen-kopen).
 - **Trap op en af.** Woon je op een verdieping of moet je een trap af naar de fietsenkelder, dan scheelt elke kilo.
 - **Fietsen zonder ondersteuning.** Is de accu leeg of rijd je liever zonder motor, dan voelt een lichte fiets veel natuurlijker.
 - **Rijgevoel.** Een lichte fiets stuurt wendbaarder en voelt sportiever aan, vooral in bochten en bij het optrekken.

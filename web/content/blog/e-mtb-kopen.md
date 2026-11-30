@@ -30,7 +30,7 @@ Weet je het niet zeker? Kies dan voor een middenweg. Een trailfiets met 140 tot 
 
 ## Hardtail of fully?
 
-Een hardtail heeft alleen voorvering. Een fully veert voor en achter. Beide hebben voor- en nadelen.
+Een hardtail heeft alleen voorvering. Een fully veert voor en achter. Beide hebben voor- en nadelen. Zoek je een robuuste fiets die ook spatborden en verlichting heeft voor dagelijks gebruik? Lees dan onze gids over een [stoere elektrische fiets](/blog/stoere-elektrische-fiets-kopen).
 
 | Eigenschap | Hardtail | Fully |
 |---|---|---|

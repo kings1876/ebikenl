@@ -66,7 +66,7 @@ Een trekkingfiets staat of valt met het gebruik van bagage. Kijk daarom naar de 
 
 Verlichting is voor veilig fietsen essentieel. Een fiets met verlichting op de accu geeft altijd licht, ook als je even stilstaat. Controleer of voor- en achterlicht zijn aangesloten op de accu en niet op een dynamo.
 
-Voor comfort kijk je naar de zadelpen, het stuur en de vork. Een voorvork met veerweg of een geveerde zadelpen neemt oneffenheden op. Een verstelbare stuurpen laat je de zithouding aanpassen. Op lange ritten merk je die details meer dan het merk op het frame.
+Voor comfort kijk je naar de zadelpen, het stuur en de vork. Een voorvork met veerweg of een geveerde zadelpen neemt oneffenheden op. Wil je veel vering en brede banden, kijk dan bij een [stoere elektrische fiets kopen](/blog/stoere-elektrische-fiets-kopen). Een verstelbare stuurpen laat je de zithouding aanpassen. Op lange ritten merk je die details meer dan het merk op het frame.
 
 ![Scott Sub 30 elektrische trekkingfiets met Bosch Performance CX motor](/images/catalog/scott-sub-30-1.webp "De Scott Sub 30 combineert een Performance CX-motor met een accu van 600 Wh.")
 
