@@ -69,7 +69,7 @@ Kies de capaciteit op basis van je gebruik. Een paar richtlijnen helpen.
 
 **Woon-werkverkeer van 20 tot 40 kilometer per dag:** kies 500 tot 600 Wh. De [Cube Aruba Hybrid 600](/product/cube-aruba-hybrid-600) heeft 600 Wh en geeft ruim voldoende reserve.
 
-**Lange tochten en bagage:** kies 700 Wh of meer. De [Cube Kathmandu Hybrid SLX 800](/product/cube-kathmandu-hybrid-slx-800) heeft 800 Wh. Lees meer over dit type in onze gids over een [trekking e-bike kopen](/blog/trekking-e-bike-kopen).
+**Lange tochten en bagage:** kies 700 Wh of meer. De [Cube Kathmandu Hybrid SLX 800](/product/cube-kathmandu-hybrid-slx-800) heeft 800 Wh. Lees meer over dit type in onze gids over een [trekking e-bike kopen](/blog/trekking-e-bike-kopen). Alle modellen met een grote accu staan in onze gids over een [elektrische fiets met grote actieradius kopen](/blog/elektrische-fiets-met-grote-actieradius-kopen).
 
 **Lichte sportfiets:** een kleine accu van 290 tot 400 Wh is genoeg, omdat het verbruik per kilometer lager ligt. De [Scott Passage 30](/product/scott-passage-30) heeft 400 Wh.
 
