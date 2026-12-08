@@ -36,7 +36,7 @@ Wil je weten hoe de Bosch-lijnen verschillen? Dat staat in onze gids over een [e
 
 ## De accu en het bereik
 
-De accu's van onze trekkingfietsen liggen tussen 360 en 840 Wh. De middelste waarde is 720 Wh. Een grote accu is bij een trekkingfiets een voordeel, omdat je er langere afstanden mee rijdt en niet bij elke tocht hoeft te laden.
+De accu's van onze trekkingfietsen liggen tussen 360 en 840 Wh. De middelste waarde is 720 Wh. Een grote accu is bij een trekkingfiets een voordeel, omdat je er langere afstanden mee rijdt en niet bij elke tocht hoeft te laden. Welke modellen 800 Wh of meer hebben, lees je in onze gids over een [elektrische fiets met grote actieradius](/blog/elektrische-fiets-met-grote-actieradius-kopen).
 
 Een eenvoudige schatting helpt bij het kiezen. Een e-bike gebruikt grofweg 6 tot 12 Wh per kilometer. Dat hangt af van je gewicht, de bagage, de wind, de ondersteuningsstand en het terrein. Bij 10 Wh per kilometer rijd je met een accu van 600 Wh dus ongeveer 60 kilometer. Met 800 Wh kom je rond de 80 kilometer. Deze getallen zijn een indicatie, geen garantie.
 
