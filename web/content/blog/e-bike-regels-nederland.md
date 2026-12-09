@@ -52,7 +52,7 @@ Een helm is voor volwassenen op een gewone e-bike niet verplicht. Het is wel aan
 
 De Rijksoverheid meldt dat het kabinet een helmplicht voorbereidt voor fatbikes en andere e-bikes voor mensen onder de 18. Dat plan werd op 28 augustus 2025 aangekondigd en moet nog worden goedgekeurd door de Tweede en Eerste Kamer. De stand van zaken kan inmiddels veranderd zijn. Controleer daarom de actuele regels op de website van de Rijksoverheid voor je een beslissing neemt.
 
-Voor ouders is het verstandig om kinderen nu al een helm te laten dragen, ook als dat niet verplicht is. Dat kost weinig en voorkomt ernstig letsel bij een val.
+Voor ouders is het verstandig om kinderen nu al een helm te laten dragen, ook als dat niet verplicht is. Meer tips voor ouders staan in onze gids over een [elektrische fiets voor kinderen](/blog/elektrische-fiets-voor-kinderen). Dat kost weinig en voorkomt ernstig letsel bij een val.
 
 ## Speed pedelec: de regels zijn anders
 

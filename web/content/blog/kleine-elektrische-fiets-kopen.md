@@ -84,7 +84,7 @@ Staat er bij een model "niet vermeld", dan heeft de fabrikant dat gegeven niet a
 
 Zoek je een e-bike voor een tiener of een jongere rijder? Dan is de keuze kleiner. In onze categorie [kinder- en jongerenfietsen](/categorie/elektrische-fietsen/kinder-en-jongerenfietsen) staat één model: de Cube Reaction Hybrid Rookie 540. Dat is een elektrische mountainbike in maat XS met 27,5-inch wielen. Hij weegt 23,8 kg en heeft een Bosch Performance Line-motor met 75 Nm, een accu van 540 Wh en een verende voorvork.
 
-Voor een jongere die vooral in de stad fietst, is een volwassen e-bike in maat XS vaak een goed alternatief. Let wel op de regels: een gewone e-bike ondersteunt tot 25 km/u. Voor een speed pedelec tot 45 km/u heb je een AM-rijbewijs nodig, en dat kun je pas vanaf 16 jaar halen. Meer over de regels lees je bij de [Consumentenbond](https://www.consumentenbond.nl/elektrische-fiets).
+Voor een jongere die vooral in de stad fietst, is een volwassen e-bike in maat XS vaak een goed alternatief. Waar je als ouder op let, lees je in onze gids over een [elektrische fiets voor kinderen](/blog/elektrische-fiets-voor-kinderen). Let wel op de regels: een gewone e-bike ondersteunt tot 25 km/u. Voor een speed pedelec tot 45 km/u heb je een AM-rijbewijs nodig, en dat kun je pas vanaf 16 jaar halen. Meer over de regels lees je bij de [Consumentenbond](https://www.consumentenbond.nl/elektrische-fiets).
 
 ## Wat kost een kleine e-bike?
 
