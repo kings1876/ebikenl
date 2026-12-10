@@ -45,3 +45,5 @@ Runs:
   Workbook: web/reports/blog-report-2026-11-30.xlsx.
   2026-12-08: elektrische-fiets-met-grote-actieradius-kopen. Whole-site Search Console 30 Nov - 6 Dec (0 impressions); homepage canonical still the old domain.
   Same page URL, updated in place. Workbook: web/reports/blog-report-2026-12-08.xlsx.
+  2026-12-10: elektrische-fiets-voor-kinderen (informational, dated 2026-12-09). Whole-site Search Console 1-7 Dec (0 impressions); sitemap 902 pages.
+  Same page URL, updated in place. Workbook: web/reports/blog-report-2026-12-10.xlsx.
